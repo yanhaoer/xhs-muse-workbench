@@ -1,0 +1,63 @@
+{
+  "muse": {
+    "loginIndicators": [
+      "button:has-text('Sign in')",
+      "button:has-text('Log in')",
+      "a:has-text('Sign in')",
+      "button:has-text('登录')",
+      "input[type='password']"
+    ],
+    "fileInput": "input[type='file']",
+    "submitButton": "button[type='submit'], button:has-text('Generate'), button:has-text('Submit'), button:has-text('生成'), button:has-text('运行'), button:has-text('提交')",
+    "runningIndicators": [
+      "[data-state='running']",
+      ".animate-spin",
+      "text=Generating",
+      "text=生成中"
+    ],
+    "generatedImages": "img[src^='http']:not([alt*='avatar']):not([alt*='logo']), img[src^='blob:']",
+    "generatedVideos": "video source[src], video[src]"
+  },
+  "xhsSearch": {
+    "loginIndicators": [
+      ".login-container",
+      "button:has-text('登录')",
+      ".qrcode-img"
+    ],
+    "captchaIndicators": [
+      ".captcha-container",
+      "#captcha",
+      "iframe[src*='captcha']",
+      "text=安全验证",
+      "text=滑动验证"
+    ],
+    "noteCards": "section.note-item, .feeds-container section",
+    "cardTitle": ".title span, a.title",
+    "cardLikes": ".like-wrapper .count, .count",
+    "cardLink": "a.cover, a[href*='/explore/']",
+    "detailBody": "#detail-desc, .desc",
+    "detailTags": "a.tag, #hash-tag",
+    "detailComments": ".comment-item .content, .comments-container .note-text"
+  },
+  "xhsCreator": {
+    "loginIndicators": [
+      ".login-box-container",
+      "text=短信登录",
+      "text=扫码登录"
+    ],
+    "imageTab": "div.creator-tab:has-text('上传图文'), span:has-text('上传图文')",
+    "fileInput": "input.upload-input, input[type='file']",
+    "titleInput": "input[placeholder*='填写标题'], input.d-text",
+    "bodyEditor": "#post-textarea, .ql-editor, [contenteditable='true']",
+    "topicSuggestion": ".ql-mention-list-item, .topic-item, .mention-item",
+    "saveDraftButton": "button:has-text('暂存离开'), button:has-text('存草稿')",
+    "publishButton": "button:has-text('发布')",
+    "scheduleToggle": "label:has-text('定时发布'), span:has-text('定时发布')",
+    "scheduleInput": "input[placeholder*='选择日期'], .el-date-editor input",
+    "publishSuccessIndicators": [
+      "text=发布成功",
+      "text=定时发布成功",
+      ".publish-success"
+    ]
+  }
+}

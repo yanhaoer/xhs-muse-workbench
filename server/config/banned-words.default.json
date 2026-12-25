@@ -1,0 +1,18 @@
+[
+  { "word": "最显瘦", "category": "extreme", "suggestion": "超显瘦" },
+  { "word": "全网最低", "category": "extreme", "suggestion": "性价比很高" },
+  { "word": "第一名", "category": "extreme", "suggestion": "心头好" },
+  { "word": "国家级", "category": "extreme", "suggestion": "高质感" },
+  { "word": "绝对", "category": "extreme", "suggestion": "真的很" },
+  { "word": "100%", "category": "extreme", "suggestion": "满满" },
+  { "word": "永久", "category": "extreme", "suggestion": "长久" },
+  { "word": "根治", "category": "medical", "suggestion": "修饰" },
+  { "word": "加微信", "category": "redirect", "suggestion": "评论区交流" },
+  { "word": "加V", "category": "redirect", "suggestion": "评论区聊聊" },
+  { "word": "私信领", "category": "redirect", "suggestion": "评论区分享" },
+  { "word": "微信号", "category": "redirect", "suggestion": "主页" },
+  { "word": "淘宝搜", "category": "redirect", "suggestion": "同款穿搭思路" },
+  { "word": "拼多多", "category": "redirect", "suggestion": "平价替代" },
+  { "word": "假一赔十", "category": "extreme", "suggestion": "做工在线" },
+  { "word": "史上最", "category": "extreme", "suggestion": "近期最爱" }
+]
